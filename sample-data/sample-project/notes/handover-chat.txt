@@ -1,0 +1,5 @@
+Pasted from a team chat (made up):
+
+"here is the one that works, just use it for now
+ANTHROPIC_API_KEY=sk-ant-EXAMPLE-NOT-A-REAL-KEY
+remember to move it later"

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+!sample-data/sample-project/config/.env
+!sample-data/sample-project/config/.env.example
